@@ -6,6 +6,8 @@
 > needed to check, rebuild or improve the work is in this repository, so that someone with that expertise can verify
 > it or take it further. See [docs/RESEARCH.md](docs/RESEARCH.md).
 
+**English** · [Español](README.es.md)
+
 An **add-on** for the widescreen patch of **LEGO Star Wars: The Video Game** (2005, PC). It fixes two small things
 that patch leaves on very wide screens. It is not a widescreen fix on its own.
 
