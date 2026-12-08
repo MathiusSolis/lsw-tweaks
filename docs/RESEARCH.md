@@ -12,7 +12,7 @@ ui_v29=%.6f scaled=%u`: it patches the game's camera aspect and a UI scale in me
 - a collected stud jumped sideways before flying to the counter;
 - in Dexter's Diner the stud counter's coins overlapped the digits.
 
-Both problems also appeared in LEGO Star Wars II once its camera was widened (see TrilogyTweaks), and the same engine
+Both problems also appeared in LEGO Star Wars II once its camera was widened (see trilogy-tweaks), and the same engine
 code turned out to be in this game.
 
 ## Code is encrypted on disk
