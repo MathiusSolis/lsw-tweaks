@@ -32,6 +32,13 @@ own instructions first. lsw-tweaks does not replace any of its files.
 Tested at 3840x1080 (32:9). The counter next to the character portrait inside levels is already right with the
 widescreen fix, so it is left alone.
 
+## Other versions
+
+This mod is made for the game updated to 1.0.0.2, as the widescreen fix requires. If the mod does not recognise the
+executable, it changes nothing and says so in the log. For any other version, the code is open: the addresses and how
+each one was found are in [docs/RESEARCH.md](docs/RESEARCH.md), so it can be adapted, by hand or with the help of an
+AI.
+
 ## Installation
 
 There are no releases to download yet, so for now you have to build it from source (see

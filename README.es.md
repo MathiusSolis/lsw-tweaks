@@ -33,6 +33,13 @@ de sus archivos.
 Probado a 3840x1080 (32:9). El contador junto al retrato del personaje dentro de los niveles ya se ve bien con la
 corrección panorámica, así que no se toca.
 
+## Otras versiones
+
+Este mod está hecho para el juego actualizado a 1.0.0.2, como pide la corrección panorámica. Si el mod no reconoce el
+ejecutable, no toca nada y lo indica en el registro. Para cualquier otra versión, el código está abierto: las
+direcciones y cómo se encontró cada una están en [docs/RESEARCH.md](docs/RESEARCH.md) (en inglés), así que se puede
+adaptar, a mano o con ayuda de una IA.
+
 ## Instalación
 
 Por ahora no hay releases para descargar: hay que compilarlo (ver [Compilar desde el código fuente](#compilar-desde-el-código-fuente)).
