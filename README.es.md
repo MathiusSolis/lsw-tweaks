@@ -33,6 +33,12 @@ de sus archivos.
 Probado a 3840x1080 (32:9). El contador junto al retrato del personaje dentro de los niveles ya se ve bien con la
 corrección panorámica, así que no se toca.
 
+## Próximamente
+
+- Un ajuste del **campo de visión (FOV)** de la cámara, como el de
+  [pirates-tweaks](https://github.com/MathiusSolis/pirates-tweaks): útil en pantallas panorámicas, donde la vista puede
+  sentirse demasiado cerrada.
+
 ## Otras versiones
 
 Este mod está hecho para el juego actualizado a 1.0.0.2, como pide la corrección panorámica. Si el mod no reconoce el

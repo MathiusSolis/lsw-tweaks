@@ -32,6 +32,11 @@ own instructions first. lsw-tweaks does not replace any of its files.
 Tested at 3840x1080 (32:9). The counter next to the character portrait inside levels is already right with the
 widescreen fix, so it is left alone.
 
+## Coming later
+
+- A **camera field-of-view (FOV)** setting, like the one in
+  [pirates-tweaks](https://github.com/MathiusSolis/pirates-tweaks): useful on wide screens, where the view can feel too tight.
+
 ## Other versions
 
 This mod is made for the game updated to 1.0.0.2, as the widescreen fix requires. If the mod does not recognise the
