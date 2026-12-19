@@ -25,6 +25,8 @@ de sus archivos.
 
 ## Qué corrige
 
+### Pantalla panorámica
+
 | Problema solo con la corrección panorámica | Con lsw-tweaks |
 |---|---|
 | Una pieza recogida **salta hacia un lado** antes de volar al contador | Vuela desde donde estaba, con su tamaño |

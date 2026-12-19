@@ -24,6 +24,8 @@ own instructions first. lsw-tweaks does not replace any of its files.
 
 ## What it fixes
 
+### Wide screens
+
 | Problem with the widescreen fix alone | With lsw-tweaks |
 |---|---|
 | A collected stud **jumps sideways** before it flies to the counter | It flies from where it was, at its size |
